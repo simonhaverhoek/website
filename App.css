@@ -1,0 +1,110 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes meerdere-kleure {
+  0%   { color: purple; }
+  33%  { color: blueviolet; }
+  66%  { color: blue; }
+  100% { color: cyan; }
+}
+
+.color-change {
+  animation: meerdere-kleure 3s infinite;
+}
+.App-header ul {
+  list-style: none;
+  padding: 0;
+}
+
+.App-header li {
+  margin: 10px 0;
+   padding-top: 80px;
+}
+
+
+.App-header a {
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+
+/* MENU STYLING */
+.menu {
+  background-color: #ffffff;
+  padding: 20px 40px;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  display: flex;              /* <-- dit zet alles op 1 lijn */
+  gap: 30px;                  /* ruimte tussen links */
+  align-items: center;
+}
+
+.menu li {
+  margin: 0;                  /* geen verticale spacing meer */
+}
+
+.menu a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: #282c34;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.menu a:hover {
+  color: #61dafb;
+}
+.menu {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+.socials a {
+  color: #61dafb;       /* vaste kleur */
+  animation: none;      /* GEEN regenboog */
+  text-decoration: none;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
